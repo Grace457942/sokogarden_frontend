@@ -29,7 +29,7 @@ const SignUp = () => {
 
       // calling the api
 
-      const response=await axios.post("http://mary.alwaysdata.net/api/signup",data)
+      const response=await axios.post("http://grace.alwaysdata.net/api/signup",data)
 
       setLoading("")
 

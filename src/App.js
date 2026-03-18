@@ -7,6 +7,7 @@ import SignUp from './components/SignUp';
 import SignIn from './components/SignIn';
 import GetProducts from './components/GetProducts';
 import AddProducts from './components/AddProducts';
+import MpesaPayment from './components/MpesaPayment';
 
 
 
@@ -34,6 +35,7 @@ function App() {
         <Route path='/signin' element={<SignIn/>}/>
         <Route path='/addproducts'element={<AddProducts/>}/>
         <Route path='/getproducts'element={<GetProducts/>}/>
+        <Route path='/mpesa'element={<MpesaPayment/>}/>
 
       </Routes>
 
